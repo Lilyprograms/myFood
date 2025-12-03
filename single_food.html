@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <header class="py-3 px-4 shadow-sm bg-white">
+      <nav class="flex justify-between items-center">
+        <a href="./index.html">MyFood</a>
+        <ul class="flex gap-5">
+          <li><a href="#">Food</a></li>
+          <li><a class="text-[orangered] border border-[orangered] py-1 px-3 rounded-sm cursor-pointer" id="my_order_btn">Orders</a></li>
+          <li><a href="#" class="bg-[orangered] text-white py-1 px-3 rounded-sm">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="w-[80%] mx-auto my-3" id="single_food_container"></div>
+    <!-- Orders -->
+    <div style="background: rgba(0, 0, 0, 0.5)" class="fixed inset-0 hidden" id="my_order_container">
+      <div class="w-150 ml-auto bg-white h-full">
+        <div class="flex justify-between items-center p-2 border-b border-gray-300">
+          <h3 class="font-medium">My Orders</h3>
+          <button class="text-3xl cursor-pointer px-3 hover:bg-gray-200" id="remove_order_container_btn">×</button>
+        </div>
+        <div class="grid gap-2 p-2" id="order_content_container"></div>
+        <div class="flex items-center gap-2 p-2">
+          <p>Subtotal:</p>
+          <span id="order_subtotal"></span>
+        </div>
+      </div>
+    </div>
+    <footer class="p-5 shadow-lg text-center border-t border-gray-200">
+      <p>&copy; All Rights Reserved</p>
+      <p>Made with <span class="text-red-500">❤</span> from Web Dev Batch 23 Class</p>
+    </footer>
+  </body>
+  <script src="./single_food.js"></script>
+  <script src="./orders.js"></script>
+</html>

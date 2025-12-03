@@ -1,0 +1,32 @@
+{
+  "vendors": [
+    {
+      "id": "3df7",
+      "f_name": "Michael",
+      "l_name": "Doe",
+      "email": "michaeldoe@gmail.com",
+      "phone": "09018271526",
+      "password": "michael123"
+    }
+  ],
+  "foods": [
+    {
+      "id": "158e",
+      "name": "Rice & Beans",
+      "price": 2400,
+      "image": "https://glovo.dhmedia.io/image/menus-glovo/products/9d6fa47c92b42626287e96a1255ddc5a5be4cb0ebbdf081ab307b6d240ab2cb5?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6MzIwLCJoZWlnaHQiOjMyMH19XQ==",
+      "descp": "A hearty, nutritious, and satisfying dish made by cooking rice and beans together for a rich, slightly nutty flavor.",
+      "vendor_id": "3df7"
+    },
+    {
+      "id": "4d16",
+      "name": "Sauce Chicken",
+      "price": 2200,
+      "image": "https://glovo.dhmedia.io/image/menus-glovo/products/312ba6f98bdf3f569a7844a36e57a7d3385ba9f79dd9199cdeb76dd4113921e6?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6MzIwLCJoZWlnaHQiOjMyMH19XQ==",
+      "descp": "Flavorful, juicy, and tender dish made by cooking chicken in a rich, savory sauce with ingredients like tomatoes, etc.",
+      "vendor_id": "3df7"
+    }
+  ],
+  "users": [],
+  "orders": []
+}

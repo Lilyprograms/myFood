@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyFood Create Food</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="flex">
+      <div class="w-100 min-h-dvh bg-gray-100">
+        <h3 class="text-center text-2xl py-3 border-b border-gray-400">Welcome Vendor</h3>
+        <ul>
+          <li><a href="./dashboard.html" class="w-full p-2 block hover:bg-gray-200">Dashboard</a></li>
+          <li><a href="./create_food.html" class="w-full p-2 block hover:bg-gray-200">Create Food</a></li>
+          <li><a href="./view_food.html" class="w-full p-2 block hover:bg-gray-200">Foods</a></li>
+        </ul>
+      </div>
+      <div class="main w-full">
+        <h3 class="text-center my-4 text-4xl font-medium">Create Food</h3>
+        <form class="w-[50%] mx-auto shadow-sm p-2 rounded-sm">
+          <div class="mb-3">
+            <label for="name">Name</label>
+            <input type="text" class="w-full border border-gray-300 outline-none p-2" id="name" />
+          </div>
+          <div class="mb-3">
+            <label for="image">Image</label>
+            <input type="text" class="w-full border border-gray-300 outline-none p-2" id="image" />
+          </div>
+          <div class="mb-3">
+            <label for="price">Price</label>
+            <input type="number" class="w-full border border-gray-300 outline-none p-2" id="price" />
+          </div>
+          <div class="mb-3">
+            <label for="description">Description</label>
+            <textarea type="text" class="w-full border border-gray-300 outline-none p-2" id="descp"></textarea>
+          </div>
+          <button class="bg-[orangered] text-white py-1 px-3 rounded-sm cursor-pointer" id="create_food_btn">Create Food</button>
+        </form>
+      </div>
+    </div>
+  </body>
+  <script src="./create_food.js"></script>
+</html>
